@@ -116,11 +116,13 @@ ver1.32.1:ipassでログインしてgoogleドライブ連携をするパター�
 ver1.32.2:細かな修正-commited
 ver1.32.3:細かな修正-commited
 ver1.32.4:細かな修正-commited
-ver1.33.0:グラフ改修-test
+ver1.33.0:グラフ改修-commited
+ver1.33.1:bugfix:体組織登録時、体脂肪率を空白にするとエラー-commited
 
 
 
 【Issues】
+
 目標設定機能-体組織
 Excel・スプレッドシート取込
 オートロードで画面外描画を破棄する方法
