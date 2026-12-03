@@ -118,7 +118,7 @@ ver1.32.3:細かな修正-commited
 ver1.32.4:細かな修正-commited
 ver1.33.0:グラフ改修-commited
 ver1.33.1:bugfix:体組織登録時、体脂肪率を空白にするとエラー-commited
-ver1.33.1:色変更
+ver1.33.1:色変更-commited
 
 
 
@@ -149,7 +149,7 @@ php vendor/bin/phinx status
 
 
 #ローカルからテスト環境へ
-cd /home/pcntfsrg/public_html/training_test
+cd /home/agqkwikz/public_html/training_test
 git fetch --all
 git reset --hard origin/master
 #DBマイグレーション
@@ -157,7 +157,7 @@ php vendor/bin/phinx migrate
 
 
 #ローカルから本番環境へ
-cd /home/pcntfsrg/public_html/training
+cd /home/agqkwikz/public_html/training
 git fetch --all
 git reset --hard origin/master
 #DBマイグレーション

@@ -24,7 +24,7 @@ if(EXEC_MODE==="Local"){
 */
 define("ROOT_URL","https://".MAIN_DOMAIN."/");
 if(EXEC_MODE==="Product"){
-  $time="2026-09-25";	//リリース日
+  $time="2026-12-03";	//リリース日
 }else{
   $time=date("YmdHis");
 }
