@@ -1,6 +1,9 @@
 /*共通*/
 body {
-	background: #f0fff0;
+   /*トップページ用*/
+	background: #e5e7ff;
+	margin: 0;
+	padding: 50px 0 70px 0;
 }
 a, 
 button, 
@@ -48,7 +51,7 @@ select {
 	border: solid 1px #67c5ff;
 	border-radius: 3px;
 	transition: .4s;
-	background: #f1f8ff;
+	background: #e5e7ff;
 	width:35px;
 	height: 25px;
 	padding:0;
@@ -76,7 +79,7 @@ ul{
 .shu{
 	color: #2d8fdd;
 	border-left: solid 6px #2d8fdd;/*左側の線*/
-	background: #f1f8ff;/*背景色*/
+	background: #e5e7ff;/*背景色*/
 	margin-bottom: 0.8px;/*下のバーとの余白*/
 	line-height: 0.8;
 	height:40px;
@@ -125,17 +128,12 @@ table {
 .lst {
 	border-bottom: 1px solid #E0E0F8;
 	box-shadow: 0 1px 0 rgba(255,255,255,1);
-	background:#f1f8ff;
+	background:#e5e7ff;
 	color: #B40431;
 	height: 45px;
 	padding-top: 3px;
 }
 
-body{    /*トップページ用*/
-	background: #f1f8ff;
-		margin: 0;
-		padding: 50px 0 70px 0;
-}
 .headerArea {  /*トップページ用*/
 	position: fixed !important;
 	position: absolute;
@@ -164,7 +162,7 @@ body{    /*トップページ用*/
 }
 
 body.graph{  /*グラフページ用*/
-	background: #f1f8ff;
+	background: #e5e7ff;
 	margin: 0;
 	padding: 375px 0 45px 0;
 	height: 100%;
