@@ -119,6 +119,7 @@ ver1.32.4:細かな修正-commited
 ver1.33.0:グラフ改修-commited
 ver1.33.1:bugfix:体組織登録時、体脂肪率を空白にするとエラー-commited
 ver1.33.1:色変更-commited
+ver1.33.2:ライブラリ更新
 
 
 
