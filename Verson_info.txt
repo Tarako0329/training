@@ -119,7 +119,7 @@ ver1.32.4:細かな修正-commited
 ver1.33.0:グラフ改修-commited
 ver1.33.1:bugfix:体組織登録時、体脂肪率を空白にするとエラー-commited
 ver1.33.1:色変更-commited
-ver1.33.2:ライブラリ更新
+ver1.33.2:ライブラリ更新-commited
 
 
 
@@ -163,3 +163,12 @@ git fetch --all
 git reset --hard origin/master
 #DBマイグレーション
 php vendor/bin/phinx migrate
+
+
+#レンタルサーバーでcomposer実行時のgit処理
+git add .
+git commit -m "ver1.33.2:ライブラリ更新"
+git fetch origin
+git merge --allow-unrelated-histories origin/master
+git remote set-url origin git@github.com:Tarako0329/training.git
+git push origin master
